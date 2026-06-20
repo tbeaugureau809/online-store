@@ -1,0 +1,89 @@
+.bio-header {
+    grid-column: 2/4;
+    grid-row: 1;
+    align-self: end;
+    font-size: 3rem;
+    padding-left: 25px;
+    font-family: 'Lexend Zetta';
+    color: white;
+}
+.bio-quote {
+ 
+    padding-left: 60px;
+    font-size: 1.5rem;
+}
+.bio {
+    
+    display: grid;
+    grid-row-start:  2;
+    grid-row-end: 5;
+    grid-column-start: 2;
+    grid-column-end: 5;
+    padding-left: 25px;
+    font-family: 'Exo 2';
+    font-size: 1rem;
+    line-height:1.6;
+    font-weight:300;
+    max-width: 75ch;
+    color:white;
+    letter-spacing: 0.01em;
+    word-spacing: 0.02em;
+
+
+}
+
+.portrait {
+
+    grid-column: 5/7;
+    grid-row: 2;
+}
+.portrait img {
+    max-width: 400px;
+    height: auto;
+    object-fit: cover;
+
+
+}
+/* Existing styles (keep your current ones) */
+
+/* Responsive fix */
+@media (max-width: 900px) {
+  .bio {
+    grid-column: 1 / -1; /* span full width */
+    grid-row: auto;
+    padding: 20px;
+    text-align: center;
+    font-size: 1rem;
+  }
+
+  .bio-header {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    font-size: 2.2rem;
+    padding-left: 15px;
+    text-align: center;
+  }
+
+  .bio-quote {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    padding: 0 20px;
+    font-size: 1.3rem;
+    text-align: center;
+  }
+
+  .portrait {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .portrait img {
+    max-width: 180px;
+    height: auto;
+    border-radius: 8px;
+    justify-items: end;
+  }
+}
